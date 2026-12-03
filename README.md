@@ -1,2 +1,3 @@
-# the-old-school-barber-shop-f88456
-Barbearia em Vila Hortência, Sorocaba - site oficial
+# The Old School Barber Shop
+
+Site gerado com dados publicos do Google Maps. Layout: Barbearia.
